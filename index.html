@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>xitas: developer tools that stay in your browser</title>
+  <meta name="description" content="Small free tools for images, text, code and everyday tasks. Your files and texts never leave your device, and there is no account.">
+  <link rel="canonical" href="https://xitas.github.io/">
+  <!-- For the preview of a shared link. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xitas">
+  <meta property="og:url" content="https://xitas.github.io/">
+  <meta property="og:title" content="xitas: developer tools that stay in your browser">
+  <meta property="og:description" content="Small free tools for images, text, code and everyday tasks. Your files and texts never leave your device, and there is no account.">
+  <meta property="og:image" content="https://xitas.github.io/media/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="The line “Developer tools that stay in your browser”, and the icons and names of all the tools.">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- theme.js keeps these in step with the chosen theme. -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f2" data-bg="#f2f2f2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1c1c" data-bg="#1c1c1c">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- All files are asked for at once: the scripts below would stop the browser from looking ahead. -->
+  <link rel="preload" as="script" href="assets/js/settings.js">
+  <link rel="preload" as="script" href="assets/js/theme.js">
+  <link rel="preload" as="script" href="assets/js/motion.js">
+  <script defer src="assets/js/tools.js"></script>
+  <script defer src="assets/js/search.js"></script>
+  <script defer src="assets/js/clock.js"></script>
+  <script defer src="assets/js/command.js"></script>
+  <script defer src="assets/js/demos.js"></script>
+  <script defer src="assets/js/app.js"></script>
+  <!-- Before the body, so that the saved theme and "Pause motion" apply before first paint. -->
+  <script src="assets/js/settings.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="xitas, home page">~/xitas<span class="caret" data-step="0" data-hold="6 6" aria-hidden="true"><i data-on="0">▍</i></span></a>
+      <button type="button" class="text-button needs-js" id="motion"><span class="when-on">Pause motion</span><span class="when-off">Play motion</span></button>
+      <div class="more needs-js" id="more-holder">
+        <button type="button" id="more" class="icon-button" aria-label="Menu" title="Menu" aria-expanded="false" aria-controls="more-menu">⋯</button>
+        <div id="more-menu" class="menu" hidden>
+          <div class="menu-item"><span aria-hidden="true">Theme</span>
+            <div class="theme-switch" role="group" aria-label="Theme">
+              <button type="button" data-theme-choice="system" aria-pressed="true" aria-label="System theme" title="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M8.5 20h7M12 16v4"/></svg></button>
+              <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5V4M12 20v2.5M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M1.5 12H4M20 12h2.5M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></button>
+              <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+            </div>
+          </div>
+          <a class="menu-item" href="https://github.com/xitas">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="hero">
+        <div>
+          <h1>Developer tools that stay in your browser.</h1>
+          <p class="lead"><!-- count -->Eleven<!-- /count --> small apps. Your files and texts never leave your device, there is no account, and the tools work offline.</p>
+        </div>
+        <div class="command" id="command" role="search">
+          <div class="command-field needs-js">
+            <span class="prompt" aria-hidden="true">&gt;</span>
+            <div class="typing">
+              <span class="example" id="example" aria-hidden="true"><!-- example -->make a photo smaller<!-- /example --></span>
+              <input type="text" id="query" role="combobox" aria-label="What do you want to do?" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-keyshortcuts="/" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="100">
+            </div>
+          </div>
+          <p class="nothing" id="nothing" hidden></p>
+          <div class="results" id="results"><!-- results -->
+<a class="result first" href="https://xitas.github.io/pixelstudio/#compress"><span>Make a photo smaller</span><span class="result-tool">PixelStudio · Compress</span></a>
+<a class="result" href="https://xitas.github.io/pixelstudio/#inspect"><span>Remove the location from a photo</span><span class="result-tool">PixelStudio · Inspect</span></a>
+<a class="result" href="https://xitas.github.io/pixelstudio/#inspect"><span>See what a photo reveals</span><span class="result-tool">PixelStudio · Inspect</span></a>
+<a class="result" href="https://xitas.github.io/pixelstudio/#convert"><span>Change the format of an image</span><span class="result-tool">PixelStudio · Convert</span></a>
+<!-- /results --></div>
+        </div>
+      </div>
+      <!-- tools -->
+<section aria-labelledby="category-0">
+<h2 id="category-0">Images <span class="count">3</span></h2>
+<div class="grid">
+<article class="card tall" data-step="3" data-hold="26 26 26 26 18 36 22 30">
+<div class="demo" aria-hidden="true"><div class="photo">
+<svg class="scene" viewBox="0 0 700 230" preserveAspectRatio="xMidYMid slice"><defs><g id="scene"><path class="sky" d="M0 0h700v230H0z"/><circle class="sun" cx="455" cy="66" r="24"/><path class="far" d="M0 140L130 52l120 72 110-50 180 74 160-56v98H0z"/><path class="near" d="M0 176l190-38 200 34 150-24 160 30v52H0z"/></g></defs><use href="#scene"/></svg>
+<div class="after" data-on="2 3"><svg class="scene" viewBox="0 0 700 230" preserveAspectRatio="xMidYMid slice"><use href="#scene"/></svg></div>
+<div class="divider" data-on="0 1 2 3"></div>
+<div class="crop" data-on="4 5"><i class="shade above"></i><i class="shade below"></i><i class="shade before"></i><i class="shade behind"></i><i class="edge top"></i><i class="edge bottom"></i><i class="edge left"></i><i class="edge right"></i></div>
+<div class="photo-label"><span data-on="0 1">lake.jpg → lake.webp</span><span data-on="2 3">Compress: before | after</span><span data-on="4 5">Crop 16:9</span><span data-on="6">Location: found</span><span data-on="7">Location: removed ✓</span></div>
+</div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="2.6" d="M5 7h22v18H5zM5 24l8-9 10 10M21 13h.1"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/pixelstudio/">PixelStudio</a></h3><p>Four image tools in one.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+<div class="chips"><a class="chip" href="https://xitas.github.io/pixelstudio/#convert">Convert<span class="lit" data-on="0 1" aria-hidden="true">Convert</span></a><a class="chip" href="https://xitas.github.io/pixelstudio/#compress">Compress<span class="lit" data-on="2 3" aria-hidden="true">Compress</span></a><a class="chip" href="https://xitas.github.io/pixelstudio/#resize">Resize &amp; Crop<span class="lit" data-on="4 5" aria-hidden="true">Resize &amp; Crop</span></a><a class="chip" href="https://xitas.github.io/pixelstudio/#inspect">Inspect<span class="lit" data-on="6 7" aria-hidden="true">Inspect</span></a></div>
+</article>
+<article class="card" data-step="0" data-hold="32 32 32 32">
+<div class="demo" aria-hidden="true"><svg class="curve" viewBox="0 0 340 130"><g transform="translate(50 90) rotate(-11.768)"><g class="bend"><path class="arm" d="M0 0L100-60 245.153 0"/><path class="stroke" d="M0 0Q100-60 245.153 0"/><path class="handle" d="M100-60h.01"/></g></g><path class="end" d="M45 85h10v10H45zM285 35h10v10h-10z"/></svg></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="2.6" d="M10 19C10 11.5 22 20.5 22 13M7 19h6v6H7zM19 7h6v6h-6z"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/svgstudio/">SVGStudio</a></h3><p>Draw shapes, and edit SVG files.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+<article class="card" data-step="0" data-hold="30 30 30 30">
+<div class="demo" aria-hidden="true"><div class="stack"><div class="icons shape-0" data-on="0"><span>x</span><span>x</span><span>x</span></div><div class="icons shape-1" data-on="1"><span>{}</span><span>{}</span><span>{}</span></div><div class="icons shape-2" data-on="2"><span>A</span><span>A</span><span>A</span></div><div class="icons shape-3" data-on="3"><span>#</span><span>#</span><span>#</span></div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="2.25" transform="translate(5.44 5.44) scale(.88)" d="M21.64 3.64l-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72M14 7l3 3M5 6v4M19 14v4M10 2v2M7 8H3M21 16h-4M11 3H9"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/favicon-maker/">Favicon Maker</a></h3><p>Every icon a website needs.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+</div>
+</section>
+<section aria-labelledby="category-1">
+<h2 id="category-1">Text and code <span class="count">5</span></h2>
+<div class="grid">
+<article class="card wide" data-step="4" data-hold="30 30 30 30 30 30">
+<div class="demo" aria-hidden="true"><div class="stack"><div data-on="0"><div class="big-text">200</div><div class="code-name">OK</div></div><div data-on="1"><div class="big-text">301</div><div class="code-name">Moved Permanently</div></div><div data-on="2"><div class="big-text">401</div><div class="code-name">Unauthorized</div></div><div data-on="3"><div class="big-text">404</div><div class="code-name">Not Found</div></div><div data-on="4"><div class="big-text">429</div><div class="code-name">Too Many Requests</div></div><div data-on="5"><div class="big-text">503</div><div class="code-name">Service Unavailable</div></div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="3" d="M7 11h18M21 7l4 4-4 4M25 21H7M11 17l-4 4 4 4"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/httpcodes/">httpcodes</a></h3><p>What each status code means, and which one to return.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+<div class="chips"><a class="chip" href="https://xitas.github.io/httpcodes/#choose">Which code should I return?</a><a class="chip" href="https://xitas.github.io/httpcodes/#compare/401-403">401 or 403?</a></div>
+</article>
+<article class="card" data-step="2" data-hold="18 18 55">
+<div class="demo" aria-hidden="true"><div class="code"><div>  const limit = 10;</div><div class="removed" data-on="1 2">- return items;</div><div class="added" data-on="2">+ return items.slice(0, limit);</div><div>  }</div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="3" d="M8 10h9M8 16h16M8 22h6M21 10h3M18 22h6"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/text-diff/">Text Diff</a></h3><p>See what changed between two texts or documents.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+<article class="card" data-step="2" data-hold="22 22 44">
+<div class="demo" aria-hidden="true"><div class="code"><div class="soft">/\d{4}-\d{2}-\d{2}/g</div><div class="stack"><div data-on="0"><div>due <b class="hit">2026-12-31</b>, then</div><div>due 2027-01-15</div><div class="soft">match 1 of 2</div></div><div data-on="1"><div>due 2026-12-31, then</div><div>due <b class="hit">2027-01-15</b></div><div class="soft">match 2 of 2</div></div><div data-on="2"><div>due <b class="hit">2026-12-31</b>, then</div><div>due <b class="hit">2027-01-15</b></div><div class="soft">2 matches</div></div></div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="2.6" d="M9 23V9h5.5a4 4 0 0 1 0 8H9M14.5 17l4.5 6M24.5 22.5v.01"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/regexlab/">RegexLab</a></h3><p>Write and test regular expressions.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+<article class="card" data-step="1" data-hold="26 56">
+<div class="demo" aria-hidden="true"><div class="code stack"><div data-on="0">{"id":42,"name":"Ada","ok":true}</div><div data-on="1">{
+  "id": 42,
+  "name": "Ada",
+  "ok": true
+}</div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="tile" width="32" height="32" rx="8"/><path class="line" stroke-width="3" d="M13 9h-.5A2.5 2.5 0 0 0 10 11.5v2A2.5 2.5 0 0 1 7.5 16 2.5 2.5 0 0 1 10 18.5v2a2.5 2.5 0 0 0 2.5 2.5h.5M19 9h.5a2.5 2.5 0 0 1 2.5 2.5v2a2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0-2.5 2.5v2a2.5 2.5 0 0 1-2.5 2.5H19"/><circle cx="16" cy="16" r="2.1"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/json-prettify/">JSON Prettify</a></h3><p>Format, check and compare JSON.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+<article class="card" data-step="2" data-hold="30 30 38">
+<div class="demo" aria-hidden="true"><div class="code stack"><div data-on="0"><div class="token"><b class="hit">eyJhbGciOiJIUzI1NiJ9</b>.eyJzdWIiOiI0MiJ9.6crJ5pQiJ_m0fbw0Zofqwyh-SZnOC0oOU_MfRcpqCdY</div><div class="says">{ "alg": "HS256" }</div></div><div data-on="1"><div class="token">eyJhbGciOiJIUzI1NiJ9.<b class="hit">eyJzdWIiOiI0MiJ9</b>.6crJ5pQiJ_m0fbw0Zofqwyh-SZnOC0oOU_MfRcpqCdY</div><div class="says">{ "sub": "42" }</div></div><div data-on="2"><div class="token">eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiJ9.<b class="hit">6crJ5pQiJ_m0fbw0Zofqwyh-SZnOC0oOU_MfRcpqCdY</b></div><div class="says">signature: valid ✓</div></div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect class="tile" width="16" height="16" rx="4"/><path transform="translate(1 3)" d="M0 0h2v10h-2z M3 8h2v2h-2z M6 0h2v10h-2z M9 8h2v2h-2z M12 0h2v10h-2z"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/jwt-decode/">JWT Decoder</a></h3><p>Read what is in a token, and check its signature.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+</div>
+</section>
+<section aria-labelledby="category-2">
+<h2 id="category-2">Everyday <span class="count">3</span></h2>
+<div class="grid">
+<article class="card" data-step="3" data-hold="32 32 32 32">
+<div class="demo" aria-hidden="true"><div class="stack"><div data-on="0"><div class="from">5 km =</div><div class="to">3.10686 mi</div></div><div data-on="1"><div class="from">72 °F =</div><div class="to">22.2222 °C</div></div><div data-on="2"><div class="from">1 kg =</div><div class="to">2.20462 lb</div></div><div data-on="3"><div class="from">100 km/h =</div><div class="to">62.1371 mph</div></div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect class="tile" width="16" height="16" rx="4"/><path transform="translate(2 2)" d="M0 1h1v10h-1z M11 1h1v10h-1z M5 5h2v2h-2z M2 6l3-3v6z M10 6l-3-3v6z"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/unit-converter/">Unit Converter</a></h3><p>Exact conversions, from length to fuel.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+<article class="card" data-step="2" data-hold="24 24 46">
+<div class="demo" aria-hidden="true"><div class="middle"><div class="stack"><div class="password" data-on="0">w7#Kp2!m</div><div class="password" data-on="1">Vx4$nB8&amp;hL6s</div><div class="password" data-on="2">r9@Tc5%YZm3q*Hd8=Wk2</div></div><div class="bar"><i></i></div><div class="stack"><div class="strength" data-on="0">Fair</div><div class="strength" data-on="1">Good</div><div class="strength" data-on="2">Excellent</div></div></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect class="tile" width="16" height="16" rx="4"/><circle class="ring" cx="5" cy="8" r="2" stroke-width="2"/><path d="M7 7h7v2h-7zM12 9h2v2h-2zM9 9h2v1h-2z"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/password-generator/">Password Generator</a></h3><p>Strong passwords, passphrases and PINs.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+<article class="card" data-step="2" data-hold="8 8 90">
+<div class="demo" aria-hidden="true"><div class="middle"><svg class="qr" viewBox="-4 -4 37 37"><path class="qr-tile" d="M-4-4h37v37h-37z"/><path data-on="1 2" d="M0 0.5h7M22 0.5h7M0 1.5h1M6 1.5h1M22 1.5h1M28 1.5h1M0 2.5h1M2 2.5h3M6 2.5h1M22 2.5h1M24 2.5h3M28 2.5h1M0 3.5h1M2 3.5h3M6 3.5h1M22 3.5h1M24 3.5h3M28 3.5h1M0 4.5h1M2 4.5h3M6 4.5h1M22 4.5h1M24 4.5h3M28 4.5h1M0 5.5h1M6 5.5h1M22 5.5h1M28 5.5h1M0 6.5h7M22 6.5h7M0 22.5h7M0 23.5h1M6 23.5h1M0 24.5h1M2 24.5h3M6 24.5h1M0 25.5h1M2 25.5h3M6 25.5h1M0 26.5h1M2 26.5h3M6 26.5h1M0 27.5h1M6 27.5h1M0 28.5h7"/><path data-on="2" d="M8 0.5h1M10 0.5h2M13 0.5h3M18 0.5h1M8 1.5h1M13 1.5h3M17 1.5h1M19 1.5h1M8 2.5h1M12 2.5h3M19 2.5h1M12 3.5h1M14 3.5h2M17 3.5h4M8 4.5h2M13 4.5h1M15 4.5h1M18 4.5h2M9 5.5h1M11 5.5h4M8 6.5h1M10 6.5h1M12 6.5h1M14 6.5h1M16 6.5h1M18 6.5h1M20 6.5h1M10 7.5h2M14 7.5h1M0 8.5h1M3 8.5h6M10 8.5h1M12 8.5h6M21 8.5h1M24 8.5h1M26 8.5h3M0 9.5h1M2 9.5h1M4 9.5h1M8 9.5h3M12 9.5h1M14 9.5h1M19 9.5h3M23 9.5h2M26 9.5h2M3 10.5h4M10 10.5h2M14 10.5h1M17 10.5h2M20 10.5h2M24 10.5h1M26 10.5h1M0 11.5h2M3 11.5h1M8 11.5h1M14 11.5h2M17 11.5h1M19 11.5h1M21 11.5h1M23 11.5h3M28 11.5h1M1 12.5h1M4 12.5h1M6 12.5h1M9 12.5h1M11 12.5h1M13 12.5h2M16 12.5h1M19 12.5h5M28 12.5h1M1 13.5h1M5 13.5h1M8 13.5h1M11 13.5h1M22 13.5h7M0 14.5h2M4 14.5h4M9 14.5h4M14 14.5h2M19 14.5h2M24 14.5h1M26 14.5h1M28 14.5h1M0 15.5h6M7 15.5h1M11 15.5h1M13 15.5h3M23 15.5h2M26 15.5h1M28 15.5h1M2 16.5h1M6 16.5h1M8 16.5h1M10 16.5h1M25 16.5h1M0 17.5h6M8 17.5h1M11 17.5h2M15 17.5h2M18 17.5h3M24 17.5h1M26 17.5h2M0 18.5h3M4 18.5h3M8 18.5h1M10 18.5h1M13 18.5h8M22 18.5h1M24 18.5h2M28 18.5h1M0 19.5h2M4 19.5h2M9 19.5h1M11 19.5h3M15 19.5h1M19 19.5h4M25 19.5h2M0 20.5h2M3 20.5h1M6 20.5h3M10 20.5h1M13 20.5h1M15 20.5h1M17 20.5h1M20 20.5h8M8 21.5h1M13 21.5h1M15 21.5h1M18 21.5h1M20 21.5h1M24 21.5h2M8 22.5h6M15 22.5h2M18 22.5h3M22 22.5h1M24 22.5h2M8 23.5h3M13 23.5h1M16 23.5h2M19 23.5h2M24 23.5h1M27 23.5h2M8 24.5h1M10 24.5h1M12 24.5h2M15 24.5h1M19 24.5h7M27 24.5h2M8 25.5h4M14 25.5h8M28 25.5h1M9 26.5h1M12 26.5h1M14 26.5h2M17 26.5h2M21 26.5h1M23 26.5h2M26 26.5h3M9 27.5h1M12 27.5h2M19 27.5h1M24 27.5h3M28 27.5h1M8 28.5h1M12 28.5h1M14 28.5h1M18 28.5h3M23 28.5h1M25 28.5h1"/></svg></div></div>
+<div class="foot"><svg class="tool-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect class="tile" width="16" height="16" rx="4"/><path fill-rule="evenodd" transform="translate(2 2)" d="M0 0h5v5h-5z M1 1v3h3v-3z M2 2h1v1h-1z M7 0h5v5h-5z M8 1v3h3v-3z M9 2h1v1h-1z M0 7h5v5h-5z M1 8v3h3v-3z M2 9h1v1h-1z M7 7h2v2h-2z M10 7h2v1h-2z M7 10h1v2h-1z M10 10h2v2h-2z"/></svg><div class="about"><h3><a class="go" href="https://xitas.github.io/quick-qr/">Quick QR</a></h3><p>QR codes for links, Wi-Fi and contacts.</p></div><span class="arrow" aria-hidden="true">→</span></div>
+</article>
+</div>
+</section>
+<!-- /tools -->
+    </main>
+
+    <footer class="site-footer">
+      <p>Free for personal use. Looking for PixelPeek? It is now <a href="https://xitas.github.io/pixelstudio/#inspect">Inspect in PixelStudio</a>.</p>
+      <a href="https://github.com/xitas">Code on GitHub</a>
+    </footer>
+  </div>
+  <p class="sr-only" id="announce" role="status"></p>
+</body>
+</html>
