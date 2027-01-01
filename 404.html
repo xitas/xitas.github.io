@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>Nothing here - xitas</title>
+  <meta name="robots" content="noindex">
+  <!-- theme.js keeps these in step with the chosen theme. -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f2" data-bg="#f2f2f2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1c1c" data-bg="#1c1c1c">
+  <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- All files are asked for at once: the scripts below would stop the browser from looking ahead. -->
+  <link rel="preload" as="script" href="/assets/js/settings.js">
+  <link rel="preload" as="script" href="/assets/js/theme.js">
+  <link rel="preload" as="script" href="/assets/js/motion.js">
+  <script defer src="/assets/js/tools.js"></script>
+  <script defer src="/assets/js/search.js"></script>
+  <script defer src="/assets/js/clock.js"></script>
+  <script defer src="/assets/js/command.js"></script>
+  <script defer src="/assets/js/demos.js"></script>
+  <script defer src="/assets/js/app.js"></script>
+  <script defer src="/assets/js/not-found.js"></script>
+  <!-- Before the body, so that the saved theme and "Pause motion" apply before first paint. -->
+  <script src="/assets/js/settings.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="xitas, home page">~/xitas<span class="caret" data-step="0" data-hold="6 6" aria-hidden="true"><i data-on="0">▍</i></span></a>
+      <button type="button" class="text-button needs-js" id="motion"><span class="when-on">Pause motion</span><span class="when-off">Play motion</span></button>
+      <div class="more needs-js" id="more-holder">
+        <button type="button" id="more" class="icon-button" aria-label="Menu" title="Menu" aria-expanded="false" aria-controls="more-menu">⋯</button>
+        <div id="more-menu" class="menu" hidden>
+          <div class="menu-item"><span aria-hidden="true">Theme</span>
+            <div class="theme-switch" role="group" aria-label="Theme">
+              <button type="button" data-theme-choice="system" aria-pressed="true" aria-label="System theme" title="System theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M8.5 20h7M12 16v4"/></svg></button>
+              <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5V4M12 20v2.5M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M1.5 12H4M20 12h2.5M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></button>
+              <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+            </div>
+          </div>
+          <a class="menu-item" href="https://github.com/xitas">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="hero">
+        <div>
+          <h1>There is nothing at this address.</h1>
+          <p class="lead">Say what you want to do, or go to <a href="/">all the tools</a>.</p>
+          <p class="lead" id="suggestion"></p>
+        </div>
+        <div class="command" id="command" role="search">
+          <div class="command-field needs-js">
+            <span class="prompt" aria-hidden="true">&gt;</span>
+            <div class="typing">
+              <span class="example" id="example" aria-hidden="true"><!-- example -->make a photo smaller<!-- /example --></span>
+              <input type="text" id="query" role="combobox" aria-label="What do you want to do?" aria-expanded="false" aria-controls="results" aria-autocomplete="list" aria-keyshortcuts="/" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="100">
+            </div>
+          </div>
+          <p class="nothing" id="nothing" hidden></p>
+          <div class="results" id="results"><!-- results -->
+<a class="result first" href="https://xitas.github.io/pixelstudio/#compress"><span>Make a photo smaller</span><span class="result-tool">PixelStudio · Compress</span></a>
+<a class="result" href="https://xitas.github.io/pixelstudio/#inspect"><span>Remove the location from a photo</span><span class="result-tool">PixelStudio · Inspect</span></a>
+<a class="result" href="https://xitas.github.io/pixelstudio/#inspect"><span>See what a photo reveals</span><span class="result-tool">PixelStudio · Inspect</span></a>
+<a class="result" href="https://xitas.github.io/pixelstudio/#convert"><span>Change the format of an image</span><span class="result-tool">PixelStudio · Convert</span></a>
+<!-- /results --></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Free for personal use. Looking for PixelPeek? It is now <a href="https://xitas.github.io/pixelstudio/#inspect">Inspect in PixelStudio</a>.</p>
+      <a href="https://github.com/xitas">Code on GitHub</a>
+    </footer>
+  </div>
+  <p class="sr-only" id="announce" role="status"></p>
+</body>
+</html>
