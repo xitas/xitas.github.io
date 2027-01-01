@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<style>.s{fill:#222222}.l{stroke:#f2f2f2}@media (prefers-color-scheme:dark){.s{fill:#e8e8e8}.l{stroke:#1c1c1c}}</style>
+<rect class="s" width="32" height="32" rx="8"/>
+<path class="l" d="M5.5 17q2.25-4 4.75-1.5q2.5 2.5 4.75-1.5M26 8l-6.5 16" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
