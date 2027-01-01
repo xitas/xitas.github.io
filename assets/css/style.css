@@ -1084,6 +1084,17 @@ h3 {
   }
 }
 
+/* No row gets a third line, so the box keeps its height while the examples run. */
+@media (max-width: 379px) {
+  .result {
+    gap: 0.5rem;
+  }
+
+  .result-tool {
+    max-width: 5.75rem;
+  }
+}
+
 /* ===== Motion ===== */
 html:not([data-motion="on"]) *,
 html:not([data-motion="on"]) *::before,

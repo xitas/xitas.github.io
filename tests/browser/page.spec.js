@@ -80,6 +80,13 @@ for (const size of PHONES) {
     await page.goto('/');
     const { field, menu } = parts(page);
     await checkPhone(page);
+    // Every task has room in a row of one height: the page stays still under the examples.
+    await field.focus();
+    for (const { text } of Tools.tasks) {
+      await field.fill(text);
+      const heights = await page.getByRole('option').evaluateAll((rows) => rows.map((row) => Math.round(row.getBoundingClientRect().height)));
+      expect(new Set(heights), text).toEqual(new Set([44]));
+    }
     await expect(page.locator('.demo').filter({ visible: true })).toHaveCount(1);
     await expect(page.locator('.tall .demo')).toBeVisible();
     await menu.click();
