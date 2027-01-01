@@ -1,0 +1,30 @@
+{
+  "name": "xitas.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The home page of the browser tools at xitas.github.io",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"tests/unit/**/*.test.js\"",
+    "test:slow": "node --test \"tests/slow/**/*.test.js\"",
+    "test:browser": "playwright test --project=chromium --project=firefox",
+    "test:browser:chromium": "playwright test --project=chromium",
+    "test:browser:firefox": "playwright test --project=firefox",
+    "test:browser:webkit": "playwright test --project=webkit",
+    "test:a11y": "playwright test --project=a11y",
+    "serve": "node tools/serve.js",
+    "page": "node tools/update-page.js",
+    "icons": "node tools/make-icons.js",
+    "screenshots": "node tools/screenshots.js",
+    "media": "node tools/make-readme-media.js",
+    "perf": "node tools/perf.js",
+    "check-links": "node tools/check-links.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "axe-core": "4.14.1"
+  }
+}
